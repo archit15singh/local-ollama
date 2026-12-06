@@ -1,6 +1,6 @@
 # Local Ollama
 
-A three-command CLI for running a prompt against Ollama. It starts a managed loopback server on demand and reuses it until you clean up. The included Codex skill teaches Codex how to call it from a shell.
+A three-command CLI for running a prompt against Ollama. It starts a managed loopback server on demand and reuses it until you clean up. The included Codex skill teaches Codex how to call it from a shell. The [repository reasoning trial](docs/repo-reasoning.md) shows where three tested models made mistakes and how those results informed the skill.
 
 ## Install
 
